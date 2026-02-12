@@ -29,22 +29,22 @@ const Main = () => {
       </div>
 
       <div id="landing-page" className="relative w-full h-full">
-        
+
         {/* PHASE 1: LOGO */}
         {!introFinished && (
-          <LogoReveal 
+          <LogoReveal
             key="logo-phase"
             masterTl={masterTl} // ✅ TS error is now gone
-            onFinish={() => setIntroFinished(true)} 
+            onFinish={() => setIntroFinished(true)}
           />
         )}
 
         {/* PHASE 2: SWAN */}
         {introFinished && !showBubbles && (
           <div className="relative z-40">
-            <SwanInteraction 
+            <SwanInteraction
               key="swan-phase"
-              onComplete={() => setShowBubbles(true)} 
+              onComplete={() => setShowBubbles(true)}
             />
           </div>
         )}
